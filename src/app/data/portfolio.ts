@@ -119,6 +119,24 @@ export const portfolio: Portfolio = {
 
     projects: [
         {
+            slug: "mybook",
+            featured: true,
+            name: {
+                pt: "MyBook — Rede Social",
+                en: "MyBook — Social Network",
+            },
+            description: {
+                pt: "Rede social full stack inspirada no Facebook, desenvolvida como projecto final do The Odin Project. Permite aos utilizadores interagir e partilhar conteúdo numa plataforma social.",
+                en: "Full-stack social network inspired by Facebook, developed as the final project of The Odin Project. Allows users to interact and share content on a social platform.",
+            },
+            imageSrc: "/projects/mybook.png",
+            stack: ["React", "TypeScript", "Node.js", "Express", "Prisma", "Next,js", "Tailwind CSS"],
+            links: [
+                { label: "Live", url: "[https://mybook-frontend-nine.vercel.app](https://mybook-frontend-nine.vercel.app)" },
+                { label: "GitHub", url: "[https://github.com/jormaedes/mybook-frontend](https://github.com/jormaedes/mybook-frontend)" }
+            ],
+        },
+        {
             slug: "messaging-app",
             featured: false,
             name: {
