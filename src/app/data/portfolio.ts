@@ -132,8 +132,8 @@ export const portfolio: Portfolio = {
             imageSrc: "/projects/mybook.png",
             stack: ["React", "TypeScript", "Node.js", "Express", "Prisma", "Next,js", "Tailwind CSS"],
             links: [
-                { label: "Live", url: "[https://mybook-frontend-nine.vercel.app](https://mybook-frontend-nine.vercel.app)" },
-                { label: "GitHub", url: "[https://github.com/jormaedes/mybook-frontend](https://github.com/jormaedes/mybook-frontend)" }
+                { label: "Live", url: "https://mybook-frontend-nine.vercel.app" },
+                { label: "GitHub", url: "https://github.com/jormaedes/mybook-frontend" }
             ],
         },
         {
